@@ -1,0 +1,1454 @@
+<!DOCTYPE html><html lang="en">
+<head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><title>AD Foundation</title><style>
+
+/* =========================
+   BASIC
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5faff;
+    color:#1f2937;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    position:relative;
+    width:100%;
+    min-height:220px;
+
+    background:linear-gradient(
+        135deg,
+        #071f4d,
+        #0b3d91,
+        #38bdf8
+    );
+
+    color:white;
+
+    padding:45px 100px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+
+    overflow:hidden;
+}
+
+
+/* =========================
+   LOGO + NAME
+========================= */
+
+.logo-area{
+    position:absolute;
+
+    top:25px;
+    left:35px;
+
+    display:flex;
+    align-items:center;
+
+    gap:12px;
+
+    z-index:5;
+}
+
+.site-logo{
+    width:70px;
+    height:70px;
+
+    object-fit:contain;
+
+    background:white;
+
+    padding:5px;
+
+    border-radius:50%;
+
+    box-shadow:
+    0 4px 15px rgba(0,0,0,0.30);
+}
+
+.logo-name{
+    font-size:22px;
+
+    font-weight:bold;
+
+    color:white;
+
+    white-space:nowrap;
+}
+
+
+/* =========================
+   HEADER TEXT
+========================= */
+
+.header-content{
+    width:100%;
+    max-width:900px;
+}
+
+header h1{
+    font-size:42px;
+
+    font-weight:700;
+
+    margin-bottom:12px;
+}
+
+header p{
+    font-size:20px;
+
+    color:#e0f2fe;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    padding:55px 20px;
+
+    text-align:center;
+
+    background:white;
+}
+
+.hero h2{
+    font-size:36px;
+
+    color:#0b3d91;
+
+    margin-bottom:12px;
+}
+
+.hero p{
+    margin-top:10px;
+
+    font-size:18px;
+
+    color:#475569;
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+.btn{
+    display:inline-block;
+
+    margin-top:22px;
+
+    padding:13px 28px;
+
+    background:#0b3d91;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:8px;
+
+    font-weight:bold;
+
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#38bdf8;
+
+    color:#071f4d;
+
+    transform:translateY(-2px);
+}
+
+
+/* =========================
+   WHATSAPP
+========================= */
+
+.whatsapp-btn{
+    display:inline-block;
+
+    margin-top:15px;
+
+    padding:13px 25px;
+
+    background:#25D366;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:8px;
+
+    font-weight:bold;
+
+    box-shadow:
+    0 4px 10px rgba(0,0,0,0.15);
+
+    transition:0.3s;
+}
+
+.whatsapp-btn:hover{
+    background:#1ebe5d;
+
+    transform:translateY(-2px);
+}
+
+
+/* =========================
+   CLASSES SECTION
+========================= */
+
+.section{
+    padding:55px 20px;
+
+    background:#f5faff;
+}
+
+.section h2{
+    text-align:center;
+
+    color:#0b3d91;
+
+    margin-bottom:35px;
+
+    font-size:32px;
+}
+
+
+/* =========================
+   CARDS
+========================= */
+
+.cards{
+    max-width:1200px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+
+    gap:22px;
+}
+
+.card{
+    background:white;
+
+    padding:22px;
+
+    border-radius:14px;
+
+    text-align:center;
+
+    border:1px solid #dbeafe;
+
+    box-shadow:
+    0 5px 18px rgba(7,31,77,0.10);
+
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-7px);
+
+    box-shadow:
+    0 10px 25px rgba(7,31,77,0.16);
+}
+
+.card h3{
+    color:#0b3d91;
+
+    margin-bottom:10px;
+
+    font-size:21px;
+}
+
+.card p{
+    color:#475569;
+
+    line-height:1.5;
+}
+
+
+/* =========================
+   CLASS IMAGES
+========================= */
+
+.card img{
+    width:100%;
+
+    height:220px;
+
+    object-fit:cover;
+
+    display:block;
+
+    margin:15px auto;
+
+    border-radius:10px;
+}
+
+
+/* =========================
+   VIDEO SECTION
+========================= */
+
+.video-section{
+    padding:60px 20px;
+
+    background:white;
+
+    text-align:center;
+}
+
+.video-section h2{
+    color:#0b3d91;
+
+    font-size:32px;
+
+    margin-bottom:12px;
+}
+
+.video-description{
+    color:#475569;
+
+    font-size:17px;
+
+    margin-bottom:30px;
+}
+
+
+/* =========================
+   VIDEO
+========================= */
+
+.video-box{
+    width:100%;
+
+    max-width:900px;
+
+    margin:auto;
+
+    background:#071f4d;
+
+    padding:10px;
+
+    border-radius:16px;
+
+    box-shadow:
+    0 8px 25px rgba(7,31,77,0.20);
+}
+
+.video-box video{
+    width:100%;
+
+    height:auto;
+
+    max-height:520px;
+
+    display:block;
+
+    border-radius:10px;
+
+    background:#000;
+}
+
+
+/* =========================
+   FORM SECTION
+========================= */
+
+.form-section{
+    padding:60px 20px;
+
+    background:#eaf6ff;
+}
+
+.form-section h2{
+    text-align:center;
+
+    color:#0b3d91;
+
+    font-size:32px;
+
+    margin-bottom:10px;
+}
+
+.form-description{
+    text-align:center;
+
+    margin-bottom:30px;
+
+    color:#475569;
+
+    font-size:16px;
+}
+
+
+/* =========================
+   FORM BOX
+========================= */
+
+.form-box{
+    max-width:650px;
+
+    margin:auto;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:
+    0 5px 20px rgba(7,31,77,0.12);
+}
+
+
+/* =========================
+   FORM
+========================= */
+
+.form-group{
+    margin-bottom:18px;
+}
+
+.form-group label{
+    display:block;
+
+    margin-bottom:7px;
+
+    font-weight:bold;
+
+    color:#1e293b;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea{
+    width:100%;
+
+    padding:13px;
+
+    border:1px solid #cbd5e1;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+    outline:none;
+
+    background:white;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus{
+    border-color:#38bdf8;
+
+    box-shadow:
+    0 0 5px rgba(56,189,248,0.25);
+}
+
+.form-group textarea{
+    height:120px;
+
+    resize:vertical;
+}
+
+
+/* =========================
+   SUBMIT BUTTON
+========================= */
+
+.submit-btn{
+    width:100%;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#0b3d91;
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.submit-btn:hover{
+    background:#38bdf8;
+
+    color:#071f4d;
+}
+
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact-section{
+    padding:55px 20px;
+
+    background:white;
+
+    text-align:center;
+}
+
+.contact-section h2{
+    color:#0b3d91;
+
+    margin-bottom:20px;
+
+    font-size:30px;
+}
+
+.contact-section p{
+    margin:9px 0;
+
+    color:#475569;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:#071f4d;
+
+    color:white;
+
+    text-align:center;
+
+    padding:25px 20px;
+}
+
+footer h3{
+    margin-bottom:8px;
+}
+
+footer p{
+    margin:5px 0;
+
+    color:#dbeafe;
+}
+
+
+/* =================================================
+   RESPONSIVE TABLET
+================================================= */
+
+@media(max-width:768px){
+
+    header{
+        min-height:230px;
+
+        padding:105px 20px 30px;
+    }
+
+    .logo-area{
+        top:18px;
+
+        left:25px;
+
+        gap:10px;
+    }
+
+    .site-logo{
+        width:58px;
+
+        height:58px;
+    }
+
+    .logo-name{
+        font-size:19px;
+    }
+
+    header h1{
+        font-size:32px;
+
+        line-height:1.2;
+    }
+
+    header p{
+        font-size:17px;
+    }
+
+    .hero h2{
+        font-size:29px;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+    .cards{
+        grid-template-columns:
+        repeat(2,1fr);
+
+        gap:18px;
+    }
+
+    .card img{
+        height:200px;
+    }
+
+    .video-section{
+        padding:50px 20px;
+    }
+
+    .video-box{
+        width:100%;
+
+        padding:7px;
+    }
+
+    .video-box video{
+        width:100%;
+
+        height:auto;
+    }
+
+    .form-section{
+        padding:50px 20px;
+    }
+
+    .form-box{
+        width:100%;
+
+        max-width:650px;
+    }
+
+}
+
+
+/* =================================================
+   RESPONSIVE MOBILE
+================================================= */
+
+@media(max-width:600px){
+
+    header{
+        min-height:225px;
+
+        padding:95px 15px 25px;
+    }
+
+    .logo-area{
+        top:15px;
+
+        left:18px;
+
+        gap:8px;
+    }
+
+    .site-logo{
+        width:52px;
+
+        height:52px;
+    }
+
+    .logo-name{
+        font-size:17px;
+    }
+
+    header h1{
+        font-size:28px;
+
+        line-height:1.2;
+    }
+
+    header p{
+        font-size:15px;
+
+        line-height:1.4;
+    }
+
+    .hero{
+        padding:40px 15px;
+    }
+
+    .hero h2{
+        font-size:27px;
+
+        line-height:1.3;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+    .btn,
+    .whatsapp-btn{
+        max-width:100%;
+    }
+
+    .section{
+        padding:45px 15px;
+    }
+
+    .section h2{
+        font-size:28px;
+    }
+
+    .cards{
+        grid-template-columns:1fr;
+
+        gap:18px;
+    }
+
+    .card{
+        width:100%;
+
+        padding:20px;
+    }
+
+    .card img{
+        width:100%;
+
+        height:auto;
+
+        max-height:250px;
+
+        object-fit:cover;
+    }
+
+
+    /* VIDEO */
+
+    .video-section{
+        padding:45px 15px;
+    }
+
+    .video-section h2{
+        font-size:27px;
+
+        line-height:1.3;
+    }
+
+    .video-description{
+        font-size:15px;
+
+        line-height:1.5;
+    }
+
+    .video-box{
+        width:100%;
+
+        padding:5px;
+
+        border-radius:12px;
+    }
+
+    .video-box video{
+        width:100%;
+
+        height:auto;
+
+        display:block;
+
+        border-radius:8px;
+    }
+
+
+    /* FORM */
+
+    .form-section{
+        padding:45px 15px;
+    }
+
+    .form-section h2{
+        font-size:28px;
+    }
+
+    .form-box{
+        width:100%;
+
+        padding:20px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea{
+        width:100%;
+
+        font-size:16px;
+    }
+
+    .submit-btn{
+        width:100%;
+
+        font-size:16px;
+    }
+
+
+    /* CONTACT */
+
+    .contact-section{
+        padding:45px 15px;
+    }
+
+    .contact-section h2{
+        font-size:27px;
+    }
+
+    .contact-section p{
+        font-size:15px;
+
+        word-break:break-word;
+    }
+
+
+    /* FOOTER */
+
+    footer{
+        padding:22px 15px;
+    }
+
+    footer h3{
+        font-size:19px;
+    }
+
+    footer p{
+        font-size:14px;
+    }
+
+}
+
+
+/* =================================================
+   SMALL MOBILE
+================================================= */
+
+@media(max-width:400px){
+
+    header{
+        min-height:215px;
+
+        padding:90px 12px 20px;
+    }
+
+    .logo-area{
+        top:10px;
+
+        left:12px;
+    }
+
+    .site-logo{
+        width:46px;
+
+        height:46px;
+    }
+
+    .logo-name{
+        font-size:15px;
+    }
+
+    header h1{
+        font-size:23px;
+    }
+
+    header p{
+        font-size:13px;
+    }
+
+    .hero h2{
+        font-size:24px;
+    }
+
+    .hero p{
+        font-size:14px;
+    }
+
+    .section h2{
+        font-size:25px;
+    }
+
+    .card h3{
+        font-size:19px;
+    }
+
+    .card img{
+        max-height:220px;
+    }
+
+    .video-section h2{
+        font-size:24px;
+    }
+
+    .form-section h2{
+        font-size:25px;
+    }
+
+    .form-box{
+        padding:16px;
+    }
+
+}
+
+
+/* =================================================
+   EXTRA SMALL PHONE
+================================================= */
+
+@media(max-width:350px){
+
+    .logo-name{
+        font-size:14px;
+    }
+
+    header h1{
+        font-size:21px;
+    }
+
+    header p{
+        font-size:12px;
+    }
+
+    .hero h2{
+        font-size:22px;
+    }
+
+    .btn,
+    .whatsapp-btn{
+        width:100%;
+
+        padding:12px 15px;
+    }
+
+}
+
+</style></head><body><!-- =========================
+     HEADER
+========================= --><header><div class="logo-area">
+
+    <img
+        src="Logo.png"
+        class="site-logo"
+        alt="AD Foundation Logo"
+    >
+
+    <span class="logo-name">
+        AD Foundation
+    </span>
+
+</div>
+
+
+<div class="header-content">
+
+    <h1>
+        AD Foundation
+    </h1>
+
+    <p>
+        Welcome to AD Foundation
+    </p>
+
+</div>
+
+</header><!-- =========================
+     HERO
+========================= --><section class="hero"><h2>
+    Learn Today, Lead Tomorrow
+</h2>
+
+<p>
+    Quality Education for Everyone
+</p>
+
+<a
+    href="#classes"
+    class="btn"
+>
+    Explore Classes
+</a>
+
+<br>
+
+<a
+    href="https://wa.me/91XXXXXXXXXX?text=Hello%20AD%20Foundation%2C%20I%20want%20to%20know%20about%20your%20classes."
+    class="whatsapp-btn"
+    target="_blank"
+>
+    💬 Message Us on WhatsApp
+</a>
+
+</section><!-- =========================
+     CLASSES
+========================= --><section
+    class="section"
+    id="classes"
+><h2>
+    Our Classes
+</h2>
+
+<div class="cards">
+
+
+    <div class="card">
+
+        <h3>
+            English
+        </h3>
+
+        <img
+            src="English.png"
+            alt="English Class"
+        >
+
+        <p>
+            Improve Speaking, Reading &amp; Writing Skills.
+        </p>
+
+    </div>
+
+
+    <div class="card">
+
+        <h3>
+            Mathematics
+        </h3>
+
+        <img
+            src="Maths.png"
+            alt="Mathematics Class"
+        >
+
+        <p>
+            Learn Basic to Advanced Mathematics.
+        </p>
+
+    </div>
+
+
+    <div class="card">
+
+        <h3>
+            Computer
+        </h3>
+
+        <img
+            src="Computer.png"
+            alt="Computer Class"
+        >
+
+        <p>
+            Basic &amp; Advanced Computer Courses.
+        </p>
+
+    </div>
+
+
+    <div class="card">
+
+        <h3>
+            Science
+        </h3>
+
+        <img
+            src="Science.png"
+            alt="Science Class"
+        >
+
+        <p>
+            Easy and Practical Science Learning.
+        </p>
+
+    </div>
+
+
+    <div class="card">
+
+        <h3>
+            Graphic Design
+        </h3>
+
+        <img
+            src="Graphic Design class.png"
+            alt="Graphic Design Class"
+        >
+
+        <p>
+            Photoshop, Illustrator &amp; Canva.
+        </p>
+
+    </div>
+
+
+    <div class="card">
+
+        <h3>
+            AI Classes
+        </h3>
+
+        <img
+            src="AI class.png"
+            alt="AI Class"
+        >
+
+        <p>
+            Artificial Intelligence &amp; Future Skills.
+        </p>
+
+    </div>
+
+
+</div>
+
+</section><!-- =========================
+     VIDEO
+========================= --><section class="video-section"><h2>
+    Learn With AD Foundation
+</h2>
+
+<p class="video-description">
+    Watch our video and learn more about AD Foundation.
+</p>
+
+
+<div class="video-box">
+
+    <video
+        controls
+        playsinline
+        preload="metadata"
+    >
+
+        <source
+            src="AD-Foundation-Video.mp4"
+            type="video/mp4"
+        >
+
+        Your browser does not support the video tag.
+
+    </video>
+
+</div>
+
+</section><!-- =========================
+     ADMISSION FORM
+========================= --><section
+    class="form-section"
+    id="admission"
+><h2>
+    Join AD Foundation
+</h2>
+
+<p class="form-description">
+    Fill the form below and send your details directly to WhatsApp.
+</p>
+
+
+<div class="form-box">
+
+    <form
+        onsubmit="sendToWhatsApp(); return false;"
+    >
+
+
+        <div class="form-group">
+
+            <label for="name">
+                Full Name *
+            </label>
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your full name"
+                required
+            >
+
+        </div>
+
+
+        <div class="form-group">
+
+            <label for="phone">
+                Mobile Number *
+            </label>
+
+            <input
+                type="tel"
+                id="phone"
+                placeholder="Enter your mobile number"
+                pattern="[0-9]{10}"
+                maxlength="10"
+                required
+            >
+
+        </div>
+
+
+        <div class="form-group">
+
+            <label for="email">
+                Email Address
+            </label>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+            >
+
+        </div>
+
+
+        <div class="form-group">
+
+            <label for="course">
+                Select Course *
+            </label>
+
+            <select
+                id="course"
+                required
+            >
+
+                <option value="">
+                    Select a course
+                </option>
+
+                <option>
+                    English
+                </option>
+
+                <option>
+                    Mathematics
+                </option>
+
+                <option>
+                    Computer
+                </option>
+
+                <option>
+                    Science
+                </option>
+
+                <option>
+                    Graphic Design
+                </option>
+
+                <option>
+                    AI Classes
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <div class="form-group">
+
+            <label for="time">
+                Preferred Class Time
+            </label>
+
+            <select id="time">
+
+                <option value="">
+                    Select preferred time
+                </option>
+
+                <option>
+                    Morning
+                </option>
+
+                <option>
+                    Afternoon
+                </option>
+
+                <option>
+                    Evening
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <div class="form-group">
+
+            <label for="message">
+                Message
+            </label>
+
+            <textarea
+                id="message"
+                placeholder="Write your message here..."
+            ></textarea>
+
+        </div>
+
+
+        <button
+            type="submit"
+            class="submit-btn"
+        >
+            💬 Send Details on WhatsApp
+        </button>
+
+
+    </form>
+
+</div>
+
+</section><!-- =========================
+     CONTACT
+========================= --><section class="contact-section"><h2>
+    Contact AD Foundation
+</h2>
+
+<p>
+    📍 Sector 92, Block A-17
+</p>
+
+<p>
+    📧 Shakshiadfoundation@gmail.com
+</p>
+
+<p>
+    📱 Contact us on WhatsApp
+</p>
+
+<a
+    href="https://wa.me/91XXXXXXXXXX"
+    class="whatsapp-btn"
+    target="_blank"
+>
+    💬 WhatsApp Us
+</a>
+
+</section><!-- =========================
+     FOOTER
+========================= --><footer><h3>
+    AD Foundation
+</h3>
+
+<p>
+    Address: Sector 92, Block A-17
+</p>
+
+<p>
+    Quality Education for Everyone
+</p>
+
+</footer><!-- =========================
+     WHATSAPP SCRIPT
+========================= --><script>
+
+function sendToWhatsApp(){
+
+    /*
+       IMPORTANT:
+       Replace 91XXXXXXXXXX with
+       your actual WhatsApp number.
+
+       Example:
+       919876543210
+
+       Do NOT use + or spaces.
+    */
+
+    var whatsappNumber =
+        "91XXXXXXXXXX";
+
+
+    var name =
+        document.getElementById("name").value;
+
+    var phone =
+        document.getElementById("phone").value;
+
+    var email =
+        document.getElementById("email").value;
+
+    var course =
+        document.getElementById("course").value;
+
+    var time =
+        document.getElementById("time").value;
+
+    var message =
+        document.getElementById("message").value;
+
+
+    var whatsappMessage =
+        "Hello AD Foundation,%0A%0A" +
+
+        "I want to join your classes.%0A%0A" +
+
+        "Name: " +
+        encodeURIComponent(name) +
+        "%0A" +
+
+        "Mobile: " +
+        encodeURIComponent(phone) +
+        "%0A" +
+
+        "Email: " +
+        encodeURIComponent(email) +
+        "%0A" +
+
+        "Course: " +
+        encodeURIComponent(course) +
+        "%0A" +
+
+        "Preferred Time: " +
+        encodeURIComponent(time) +
+        "%0A" +
+
+        "Message: " +
+        encodeURIComponent(message);
+
+
+    var whatsappURL =
+        "https://wa.me/" +
+        whatsappNumber +
+        "?text=" +
+        whatsappMessage;
+
+
+    window.open(
+        whatsappURL,
+        "_blank"
+    );
+
+}
+
+</script></body></html>
